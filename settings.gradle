@@ -1,0 +1,2 @@
+rootProject.name = 'winwin-test'
+include 'auth-api', 'data-api'
